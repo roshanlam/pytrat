@@ -12,6 +12,10 @@ one the user actually authorized. It implements OAuth **Transaction Tokens**
 ([`draft-ietf-oauth-transaction-tokens-11`](docs/spec/draft-ietf-oauth-transaction-tokens-11.txt),
 IETF OAuth Working Group), with an experimental profile for **AI agents**.
 
+[![PyTraT in 22 seconds: a compromised payment-service rewrites $100.00 to $9,000.00 and the ledger refuses it with 403 TRANSACTION_CONTEXT_MISMATCH](docs/assets/pytrat-demo.gif)](docs/assets/pytrat-demo.mp4)
+
+*The terminal output is a real `pytrat demo` run. [Watch with sound](docs/assets/pytrat-demo.mp4).*
+
 ```bash
 pip install "pytrat[all]"
 pytrat demo
