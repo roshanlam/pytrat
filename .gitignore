@@ -25,3 +25,6 @@ examples/**/keys/
 crash-*
 leak-*
 timeout-*
+
+# /brag-slim launch video working files (the published copies live in docs/assets/)
+brag-output*/
